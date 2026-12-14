@@ -1,5 +1,5 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Hi%20there!&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=FFB5C0"  />
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Hi%20there!%20%F0%9F%91%8B&fontSize=55&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&color=0:F8BBD0,100:D8829D&animation=twinkling" />
 </div>
 
 <div align="center">
@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">I'm a Systems Engineering student at EAFIT University, building my path across two exciting tracks: Software Development and Data Science. I love learning and sharing what I know.<br><br>🎓 Studying Systems Engineering at EAFIT University<br>👩‍🏫 Teaching Assistant — helping fellow students excel in their courses<br>🌱 Currently exploring Vue.js, NestJS, and Nuxt in depth<br>🔍 Interested in full-stack development and data-driven solutions<br>📍 Based in Medellín, Colombia</p>
+<p align="left">Hi there! I'm a Systems Engineering student at EAFIT University passionate about <b>Data Engineering</b> and building reliable, data-driven solutions. I focus on understanding how data flows and creates value, backed by solid software development foundations.<br><br>🗄️ <b>Core Interests:</b> Data Engineering, data architectures, and full-stack development<br>👩‍🏫 <b>Experience:</b> Teaching Assistant & Academic Mediator — strengthened my communication, leadership, and problem-solving skills by mentoring fellow students<br>🌱 <b>Current Goal:</b> Building hands-on data projects and deepening my technical foundations<br>📍 <b>Location:</b> Medellín, Colombia<br><br>Always open to learning, collaborating on projects, or connecting with people in the tech and data community.</p>
 
 
 

@@ -1,5 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Hi%20there!%20I'm%20[Tu%20Nombre]&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=Systems%20Engineering%20Student%20%7C%20Data%20Engineering%20Enthusiast&descSize=18&descAlign=50&descAlignY=60&color=0:FFB5C0,50:F48FB1,100:E57399&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&color=0:FFC1CC,100:F48FB1" />
+  
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D85A7F&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+GitHub;Systems+Engineering+Student+%40+EAFIT;Passionate+about+Data+Engineering;Teaching+Assistant+%26+Academic+Mediator" alt="Typing SVG" />
+  </a>
 </div>
 
 <div align="center">
